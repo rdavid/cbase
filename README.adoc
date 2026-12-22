@@ -13,6 +13,7 @@
 :url-goredo: http://www.goredo.stargrave.org/INSTALL.html
 :url-hoc: https://hitsofcode.com/view/github/rdavid/cbase?branch=master
 :url-license: https://github.com/rdavid/cbase/blob/master/LICENSES/0BSD.txt
+:url-lychee: https://lychee.cli.rs/
 :url-redo: http://cr.yp.to/redo.html
 :url-reuse: https://reuse.software/
 :url-test: https://github.com/rdavid/cbase/actions/workflows/test.yml
@@ -64,6 +65,7 @@ messages:
 {url-actionlint}[`actionlint`],
 {url-checkmake}[`checkmake`],
 {url-conform}[`conform`],
+{url-lychee}[`lychee`],
 {url-reuse}[`reuse`],
 {url-tombi}[`tombi`],
 {url-typos}[`typos`],
