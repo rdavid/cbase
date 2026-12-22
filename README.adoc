@@ -16,6 +16,7 @@
 :url-redo: http://cr.yp.to/redo.html
 :url-reuse: https://reuse.software/
 :url-test: https://github.com/rdavid/cbase/actions/workflows/test.yml
+:url-tombi: https://tombi-toml.github.io/tombi/
 :url-typos: https://github.com/crate-ci/typos
 :url-yamllint: https://yamllint.readthedocs.io/
 :url-zizmor: https://docs.zizmor.sh/
@@ -64,6 +65,7 @@ messages:
 {url-checkmake}[`checkmake`],
 {url-conform}[`conform`],
 {url-reuse}[`reuse`],
+{url-tombi}[`tombi`],
 {url-typos}[`typos`],
 {url-yamllint}[`yamllint`],
 {url-zizmor}[`zizmor`].
