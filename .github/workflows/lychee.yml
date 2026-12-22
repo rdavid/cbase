@@ -3,7 +3,9 @@
 #
 # Checks the links in the sources, workflows, and documentation with lychee.
 # Runs only when a checked file or the lychee configuration changes. A weekly
-# run also catches links that break between commits.
+# run also catches links that break between commits. The cache step restores
+# the results of an earlier run, so a link checked within a day skips the
+# request.
 ---
 name: lychee
 'on':
@@ -36,6 +38,11 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
+      - uses: actions/cache@v6.1.0
+        with:
+          key: lychee-${{ github.sha }}
+          path: .lycheecache
+          restore-keys: lychee-
       - uses: lycheeverse/lychee-action@v2.9.0
         with:
           args: >-
@@ -45,3 +52,4 @@ jobs:
             'include/*.h'
             README.adoc
             'src/*.c'
+          lycheeVersion: v0.24.2

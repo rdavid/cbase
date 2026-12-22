@@ -1,14 +1,21 @@
 # SPDX-FileCopyrightText: 2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
 #
-# Configures the lychee link checker. Excludes the release download prefixes
+# Configures the lychee link checker. Caches results for a day, but never a
+# rate limit or a server error, so a transient failure is checked again on
+# the next run. Waits ten seconds between retries, because a quick retry
+# often hits the same brief outage. Excludes the release download prefixes
 # that workflows complete at run time, Stack Overflow, which rejects automated
 # requests with 403, and the CMU club site, which answers 503 while it is down.
 # Accepts 429, since a rate-limited response shows that the host is up, not a
 # broken link.
 accept = ['100..=103', '200..=299', '429']
+cache = true
+cache_exclude_status = "429, 500.."
 exclude = [
 	'/releases/download$',
 	'^http://www\.club\.cc\.cmu\.edu/',
 	'^https://stackoverflow\.com/',
 ]
+max_retries = 3
+retry_wait_time = 10
