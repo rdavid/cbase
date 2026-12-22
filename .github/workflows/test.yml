@@ -1,8 +1,9 @@
 # SPDX-FileCopyrightText: 2025-2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
 #
-# Compiles the library with all warnings as errors on each supported
-# runner.
+# Compiles the library as strict C99 with all warnings as errors on each
+# supported runner. The POSIX feature macro declares strerror_r and
+# localtime_r, which glibc hides under -std=c99.
 ---
 name: test
 'on':
@@ -46,10 +47,15 @@ jobs:
           persist-credentials: false
       - run: |
           cc \
+            -D_POSIX_C_SOURCE=200809L \
             -Iinclude \
             -Wall \
+            -Wconversion \
             -Werror \
             -Wextra \
+            -Wshadow \
             -c \
             -o base.o \
+            -pedantic \
+            -std=c99 \
             src/base.c
