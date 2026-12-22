@@ -8,7 +8,6 @@
 :url-actionlint: https://rhysd.github.io/actionlint/
 :url-author: https://rdavid.github.io/
 :url-base: https://github.com/rdavid/shellbase/blob/master/lib/base.sh
-:url-checkmake: https://github.com/checkmake/checkmake
 :url-conform: https://github.com/siderolabs/conform
 :url-goredo: http://www.goredo.stargrave.org/INSTALL.html
 :url-hoc: https://hitsofcode.com/view/github/rdavid/cbase?branch=master
@@ -63,7 +62,6 @@ Sergey Matveev's {url-goredo}[`goredo`] is a good implementation.
 `redo lint` runs the following linters on the source files and commit
 messages:
 {url-actionlint}[`actionlint`],
-{url-checkmake}[`checkmake`],
 {url-conform}[`conform`],
 {url-lychee}[`lychee`],
 {url-reuse}[`reuse`],
