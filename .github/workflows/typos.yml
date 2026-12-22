@@ -1,5 +1,7 @@
 # SPDX-FileCopyrightText: 2025-2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
+#
+# Checks the spelling in every file with typos.
 ---
 name: typos
 'on':

@@ -1,5 +1,8 @@
 # SPDX-FileCopyrightText: 2025-2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
+#
+# Lints the Makefiles with checkmake. Fetches the release binary, verifies it
+# against a pinned checksum, and caches it by version.
 ---
 name: checkmake
 'on':
@@ -35,7 +38,7 @@ jobs:
           key: checkmake-0.3.2-${{ runner.os }}
       - if: steps.cache.outputs.cache-hit != 'true'
         run: |
-          srv=https://github.com/mrtazz/checkmake/releases/download
+          srv=https://github.com/checkmake/checkmake/releases/download
           sum=e2effb876913f3ee2caef0ba35f6202c5e8a3cd55a077d8d2b9ce2034257b6af
           ver=0.3.2
           curl \

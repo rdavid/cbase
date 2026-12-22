@@ -8,7 +8,7 @@
 :url-actionlint: https://rhysd.github.io/actionlint/
 :url-author: https://rdavid.github.io/
 :url-base: https://github.com/rdavid/shellbase/blob/master/lib/base.sh
-:url-checkmake: https://github.com/mrtazz/checkmake
+:url-checkmake: https://github.com/checkmake/checkmake
 :url-conform: https://github.com/siderolabs/conform
 :url-goredo: http://www.goredo.stargrave.org/INSTALL.html
 :url-hoc: https://hitsofcode.com/view/github/rdavid/cbase?branch=master
